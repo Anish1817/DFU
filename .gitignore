@@ -1,0 +1,34 @@
+# The project contains sensitive image data and image-level predictions.
+# Keep new file types and new directories private until reviewed.
+/*
+!/.gitignore
+!/README.md
+!/wag5/
+!/benchmarks/
+/benchmarks/*
+!/benchmarks/wagner_random.csv
+
+/wag5/*
+!/wag5/requirements.txt
+!/wag5/infer.py
+!/wag5/gradcam.py
+!/wag5/compare_results.py
+!/wag5/colab_stage_a_screening.ipynb
+!/wag5/colab_dfu_mambakan_pipeline.ipynb
+!/wag5/src/
+!/wag5/leakage_free/
+
+/wag5/src/*
+!/wag5/src/*.py
+!/wag5/src/models/
+/wag5/src/models/*
+!/wag5/src/models/*.py
+
+/wag5/leakage_free/*
+!/wag5/leakage_free/DFU_Leakage_Free_Training.ipynb
+!/wag5/leakage_free/audit/
+/wag5/leakage_free/audit/*
+!/wag5/leakage_free/audit/dataset_audit.py
+!/wag5/leakage_free/manifests/
+/wag5/leakage_free/manifests/*
+!/wag5/leakage_free/manifests/build_grouped_splits.py

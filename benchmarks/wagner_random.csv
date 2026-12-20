@@ -1,0 +1,6 @@
+model,split_seed,test_images,accuracy_percent,macro_f1,macro_precision,macro_recall,macro_auc
+efficientnet_b0,42,1507,97.35,0.9730,0.9729,0.9731,0.9970
+dfu_mambakan,42,1507,84.07,0.8409,0.8409,0.8429,0.9631
+resnet50,42,1507,97.54,0.9753,0.9753,0.9753,0.9962
+vit_tiny,42,1507,97.35,0.9733,0.9734,0.9733,0.9951
+mobilenetv3_small,42,1507,96.95,0.9695,0.9696,0.9695,0.9952
